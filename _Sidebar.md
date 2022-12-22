@@ -1,7 +1,7 @@
 **wiki**
 * [Home](https://github.com/mdshahadothosen2001/shoppingMall/wiki)
 
-**Menu**
+**Code Execute**
 * [Source Code]
 * [Run Code]
 * [Expected Output]
